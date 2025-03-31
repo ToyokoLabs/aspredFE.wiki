@@ -1,5 +1,6 @@
-Registration
-Login
+
+[Registration](https://github.com/ToyokoLabs/aspredFE/wiki/Registration)
+[Login]()
 Navigation
 Submit Sequences
 View Submissions
