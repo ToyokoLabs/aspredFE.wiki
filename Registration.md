@@ -19,3 +19,7 @@ As a new user, I want to create an account so that I can access the ASPred analy
 - The system should require users to **confirm their password** by entering it twice.
 
 - The system should implement a **CAPTCHA ("I'm not a robot")** to prevent bot registrations.
+
+![registe-login](https://github.com/ToyokoLabs/aspredFE/blob/main/images/regiter-login.png)
+
+![Register](https://github.com/ToyokoLabs/aspredFE/blob/main/images/register.png)
