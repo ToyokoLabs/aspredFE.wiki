@@ -18,3 +18,7 @@ As a logged-in user on the "Submit Sequences" page, I want to submit an amino ac
 - A **"Submit"** and a **"Cancel"** button should be placed **below the text box**.
 
 - Upon successful submission, a **confirmation message** should appear in the **View Submissions** page, indicating that "Your sequence has been submitted successfully".
+
+![submit](https://github.com/ToyokoLabs/aspredFE/blob/main/images/submit.png)
+
+![error](https://github.com/ToyokoLabs/aspredFE/blob/main/images/error.png)
