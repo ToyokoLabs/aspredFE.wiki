@@ -13,3 +13,5 @@ As a logged-in user on the “View Submissions” page, I want to view my past s
   - **Result date**
 
 - If no submissions exist, the page should display a message: **"No submissions found. Submit a sequence to get started!"**.
+
+![submissions](https://github.com/ToyokoLabs/aspredFE/blob/main/images/submissions.png)
