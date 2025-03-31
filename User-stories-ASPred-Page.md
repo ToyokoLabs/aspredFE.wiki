@@ -5,7 +5,7 @@
 
 [Navigation](https://github.com/ToyokoLabs/aspredFE/wiki/Navigation)
 
-Submit Sequences
+[Submit Sequences](https://github.com/ToyokoLabs/aspredFE/wiki/Submit-Sequences)
 
 View Submissions
 
