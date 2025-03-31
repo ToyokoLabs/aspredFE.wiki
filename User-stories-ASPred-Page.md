@@ -3,7 +3,7 @@
 
 [Login](https://github.com/ToyokoLabs/aspredFE/wiki/Login)
 
-Navigation
+[Navigation](https://github.com/ToyokoLabs/aspredFE/wiki/Navigation)
 
 Submit Sequences
 
