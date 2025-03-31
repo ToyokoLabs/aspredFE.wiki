@@ -12,3 +12,5 @@ As a logged-in user, I want to see two options: "Submit Sequences" and "View Sub
 - The **"View Submissions"** button should navigate users to a history page listing their previous sequence analyses.
 
 - The interface should be **user-friendly**.
+
+![](https://github.com/ToyokoLabs/aspredFE/blob/main/images/welcome.png)
