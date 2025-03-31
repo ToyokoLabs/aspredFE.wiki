@@ -1,3 +1,9 @@
+Registration
+Login
+Navigation
+Submit Sequences
+View Submissions
+
 ## Title: Registration
 ## User Story: 
 As a new user, I want to create an account so that I can access the ASPred analysis tool.
